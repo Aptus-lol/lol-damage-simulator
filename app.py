@@ -114,6 +114,7 @@ def _build_damage_timeline(damage_events, total_damage):
 def run_simulation(
     champion_name,
     level,
+    current_hp_percent,
     items,
     runes,
     ability_levels,
@@ -124,7 +125,7 @@ def run_simulation(
     rune_configurations=None,
 ):
     champion_cls = CHAMPION_CLASSES[champion_name]
-    champion = champion_cls(level=level)
+    champion = champion_cls(level=level, current_hp_percent=current_hp_percent)
     champion.set_ability_levels(ability_levels)
 
     if items:
@@ -262,6 +263,11 @@ with st.sidebar:
             quantity = 1
         expanded_runes.extend([rune_name] * quantity)
 
+    if "Last Stand" in expanded_runes:
+        current_hp_percent = st.slider("Champion Current HP (%)", 1, 100, 100, key="current_hp_percent_slider")
+    else:
+        current_hp_percent = 100
+
     item_configurations = {}
     configurable_items = [item for item in items_selected if item in ITEM_CONFIGURATION_FIELDS]
     if configurable_items:
@@ -350,6 +356,7 @@ def perform_simulation():
     return run_simulation(
         champion_name,
         level,
+        current_hp_percent,
         expanded_items,
         expanded_runes,
         ability_levels,
