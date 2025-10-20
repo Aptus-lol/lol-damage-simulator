@@ -1,0 +1,364 @@
+{
+  "Aether Wisp": {
+    "stats": {
+      "ap": 30,
+      "move_speed_percent": 0.04
+    }
+  },
+  "Amplifying Tome": {
+    "stats": {
+      "ap": 20
+    }
+  },
+  "Banshee's Veil": {
+    "stats": {
+      "ap": 105,
+      "magic_resist": 40
+    },
+    "passive": {
+      "name": "Annul",
+      "description": "Grants a spell shield that blocks the next enemy ability."
+    }
+  },
+  "Blighting Jewel": {
+    "stats": {
+      "ap": 25,
+      "percent_mpen": 0.13
+    }
+  },
+  "Blasting Wand": {
+    "stats": {
+      "ap": 45
+    }
+  },
+  "Glowing Mote": {
+    "stats": {
+      "ability_haste": 5
+    }
+  },
+  "Cosmic Drive": {
+    "stats": {
+      "ap": 70,
+      "health": 350,
+      "ability_haste": 25
+    },
+    "passive": {
+      "name": "Spelldance",
+      "description": "Damaging an enemy champion grants bonus movement speed."
+    }
+  },
+  "Cryptbloom": {
+    "stats": {
+      "ap": 75,
+      "ability_haste": 20,
+      "percent_mpen": 0.3
+    },
+    "passive": {
+      "name": "Life From Death",
+      "description": "Getting a takedown on an enemy champion within 3 seconds of damaging them creates a healing nova on their location."
+    }
+  },
+  "Fated Ashes": {
+    "stats": {
+      "ap": 30
+    },
+    "passive": {
+      "name": "Inflame",
+      "damage_type": "Magic",
+      "burn": {
+        "percent_max_hp": 0,
+        "flat_damage_per_second": 5,
+        "initial_delay": 0.15,
+        "tick_interval": 0.5,
+        "refresh_duration": 2.65
+      }
+    }
+  },
+  "Fiendish Codex": {
+    "stats": {
+      "ap": 25,
+      "ability_haste": 10
+    }
+  },
+  "Haunting Guise": {
+    "stats": {
+      "ap": 30,
+      "health": 200
+    },
+    "passive": {
+      "name": "Madness",
+      "agony": {
+        "amp_initial_delay": 0.1,
+        "amp_tier_times": [
+          1.0,
+          2.0
+        ],
+        "amp_values": [
+          1.02,
+          1.04,
+          1.06
+        ]
+      }
+    }
+  },
+  "Hextech Alternator": {
+    "stats": {
+      "ap": 45
+    },
+    "passive": {
+      "name": "Revved",
+      "description": "Damaging an enemy champion deals bonus magic damage. (40s cooldown)",
+      "damage_type": "Magic",
+      "proc_damage": 65
+    }
+  },
+  "Horizon Focus": {
+    "stats": {
+      "ap": 125,
+      "ability_haste": 25
+    },
+    "passive": {
+      "name": "Hypershot",
+      "description": "Damaging a champion with an ability at long range reveals them."
+    }
+  },
+  "Liandry's Torment": {
+    "stats": {
+      "ap": 60,
+      "health": 300
+    },
+    "passive": {
+      "name": "Torment and Agony",
+      "damage_type": "Magic",
+      "burn": {
+        "percent_max_hp": 0.01,
+        "initial_delay": 0.15,
+        "tick_interval": 0.5,
+        "tick_count": 6,
+        "refresh_duration": 2.9
+      },
+      "agony": {
+        "amp_initial_delay": 0.1,
+        "amp_tier_times": [
+          1.0,
+          2.0
+        ],
+        "amp_values": [
+          1.02,
+          1.04,
+          1.06
+        ]
+      }
+    }
+  },
+  "Lich Bane": {
+    "stats": {
+      "ap": 100,
+      "ability_haste": 10
+    },
+    "passive": {
+      "name": "Spellblade",
+      "damage_type": "Magic",
+      "base_ad_ratio": 0.75,
+      "ap_ratio": 0.4,
+      "bonus_as": 50,
+      "cooldown": 1.5
+    }
+  },
+  "Malignance": {
+    "stats": {
+      "ap": 90,
+      "ability_haste": 15,
+      "mana": 600
+    },
+    "passive": {
+      "name": "Scorn",
+      "damage_type": "Magic",
+      "mr_shred": 10,
+      "burn_duration": 1.6,
+      "burn_base_damage_per_tick": 15,
+      "burn_ap_ratio_per_tick": 0.0125,
+      "burn_tick_interval": 0.25
+    }
+  },
+  "Mejai's Soulstealer": {
+    "stats": {
+      "ap": 20,
+      "health": 100
+    }
+  },
+  "Morellonomicon": {
+    "stats": {
+      "ap": 75,
+      "health": 350,
+      "ability_haste": 15
+    },
+    "passive": {
+      "name": "Affliction",
+      "description": "Dealing magic damage applies Grievous Wounds to enemy champions."
+    }
+  },
+  "Nashor's Tooth": {
+    "stats": {
+      "ap": 80,
+      "bonus_as": 50,
+      "ability_haste": 15
+    },
+    "passive": {
+      "name": "Icathian Bite",
+      "description": "Attacks apply bonus on-hit magic damage.",
+      "damage_type": "Magic",
+      "on_hit": {
+        "base_damage": 15,
+        "ap_ratio": 0.15
+      }
+    }
+  },
+  "Needlessly Large Rod": {
+    "stats": {
+      "ap": 65
+    }
+  },
+  "Oblivion Orb": {
+    "stats": {
+      "ap": 25
+    }
+  },
+  "Rabadon's Deathcap": {
+    "stats": {
+      "ap": 130
+    },
+    "passive": {
+      "name": "Magical Opus",
+      "ap_multiplier": 0.3
+    }
+  },
+  "Riftmaker": {
+    "stats": {
+      "ap": 70,
+      "health": 350,
+      "ability_haste": 15
+    },
+    "passive": {
+      "name": "Void Corruption & Void-Infusion",
+      "agony": {
+        "amp_initial_delay": 0.1,
+        "amp_tier_times": [
+          1.0,
+          2.0,
+          3.0,
+          4.0
+        ],
+        "amp_values": [
+          1.02,
+          1.04,
+          1.06,
+          1.08
+        ]
+      },
+      "stat_conversions": [
+        {
+          "from_stat": "health",
+          "to_stat": "ap",
+          "ratio": 0.02,
+          "source": "bonus"
+        }
+      ]
+    }
+  },
+  "Rylai's Crystal Scepter": {
+    "stats": {
+      "ap": 65,
+      "health": 400
+    }
+  },
+  "Seeker's Armguard": {
+    "stats": {
+      "ap": 40,
+      "armor": 25
+    }
+  },
+  "Shadowflame": {
+    "stats": {
+      "ap": 110,
+      "flat_mpen": 15
+    },
+    "passive": {
+      "name": "Cinderbloom",
+      "description": "Magic damage and true damage critically strike enemies below 40% health for 20% increased damage.",
+      "amp_threshold_percent": 0.4,
+      "amp_value": 1.2
+    }
+  },
+  "Sheen": {
+    "stats": {
+      "ability_haste": 10
+    },
+    "passive": {
+      "name": "Spellblade",
+      "description": "After using an ability, your next attack is enhanced with bonus physical damage equal to 100% of your base AD.",
+      "damage_type": "Physical",
+      "base_ad_ratio": 1.0
+    }
+  },
+  "Sorcerer's Shoes": {
+    "stats": {
+      "flat_mpen": 12
+    }
+  },
+  "Spellslinger's Shoes": {
+    "stats": {
+      "percent_mpen": 0.07,
+      "flat_mpen": 18
+    }
+  },
+  "Stormsurge": {
+    "stats": {
+      "ap": 90,
+      "flat_mpen": 15
+    },
+    "passive": {
+      "name": "Squall",
+      "damage_type": "Magic",
+      "trigger_threshold_percent": 0.25,
+      "damage_window": 2.5,
+      "lightning_delay": 2.0,
+      "base_damage": 125,
+      "ap_ratio": 0.1
+    }
+  },
+  "Triumphant Sorcerer's Shoes": {
+    "stats": {
+      "flat_mpen": 14
+    }
+  },
+  "Verdant Barrier": {
+    "stats": {
+      "ap": 40,
+      "magic_resist": 25
+    }
+  },
+  "Void Staff": {
+    "stats": {
+      "ap": 95,
+      "percent_mpen": 0.4
+    }
+  },
+  "Zhonya's Hourglass": {
+    "stats": {
+      "ap": 105,
+      "armor": 50
+    },
+    "active": {
+      "name": "Stasis",
+      "description": "Become invulnerable and untargetable for 2.5 seconds, but unable to act. (120s cooldown)"
+    }
+  },
+  "Hextech Rocketbelt": {
+    "stats": {
+      "ap": 70,
+      "ability_haste": 20,
+      "health": 300
+    }
+  }
+}

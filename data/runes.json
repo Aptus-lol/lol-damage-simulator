@@ -1,0 +1,199 @@
+{
+  "Electrocute": {
+    "trigger_window_seconds": 3,
+    "damage": {
+      "base_by_level": [
+        70,
+        80,
+        90,
+        100,
+        110,
+        120,
+        130,
+        140,
+        150,
+        160,
+        170,
+        180,
+        190,
+        200,
+        210,
+        220,
+        230,
+        240
+      ],
+      "bonus_ad_ratio": 0.1,
+      "ap_ratio": 0.05
+    }
+  },
+  "Lethal Tempo": {
+    "duration": 6,
+    "max_stacks": 6,
+    "bonus_as_per_stack": {
+      "melee": 6,
+      "ranged": 4.5
+    },
+    "empowered": {
+      "melee": {
+        "base_min": 9,
+        "base_max": 30,
+        "bonus_as_scale": 1.0
+      },
+      "ranged": {
+        "base_min": 6,
+        "base_max": 24,
+        "bonus_as_scale": 0.6666667
+      }
+    }
+  },
+  "Legend: Alacrity": {
+    "base_as": 3,
+    "as_per_stack": 1.5,
+    "max_stacks": 10
+  },
+  "Legend: Haste": {
+    "ah_per_stack": 1.5,
+    "max_stacks": 10
+  },
+  "10% bonus attack speed": {
+    "bonus_as_percent": 10
+  },
+  "Press the Attack": {
+    "hits_to_proc": 3,
+    "proc_base_damage": 40,
+    "proc_damage_per_level": 7.0588,
+    "damage_amp_percent": 0.08
+  },
+  "Coup de Grace": {
+    "health_threshold_percent": 0.4,
+    "damage_amp_percent": 0.08
+  },
+  "Cut Down": {
+    "health_threshold_percent": 0.6,
+    "damage_amp_percent": 0.08
+  },
+  "Dark Harvest": {
+    "health_threshold_percent": 0.5,
+    "base_damage": 30,
+    "damage_per_soul": 11,
+    "bonus_ad_ratio": 0.1,
+    "ap_ratio": 0.05,
+    "cooldown": 45
+  },
+  "Transcendence": {
+    "level_thresholds": {
+      "5": 5,
+      "8": 5
+    }
+  },
+  "Absolute Focus": {
+    "base_ap": 3,
+    "ap_growth": 1.588235294117647,
+    "base_ad": 1.8,
+    "ad_growth": 0.9529411764705882
+  },
+  "Water Walking": {
+    "base_ap": 13,
+    "ap_growth": 1,
+    "base_ad": 7.8,
+    "ad_growth": 0.6
+  },
+  "Gathering Storm": {
+    "thresholds": [
+      {
+        "min_minutes": 10,
+        "ap": 8,
+        "ad": 4.8
+      },
+      {
+        "min_minutes": 20,
+        "ap": 24,
+        "ad": 14.4
+      },
+      {
+        "min_minutes": 30,
+        "ap": 48,
+        "ad": 28.8
+      },
+      {
+        "min_minutes": 40,
+        "ap": 80,
+        "ad": 48.0
+      }
+    ]
+  },
+  "Sudden Impact": {
+    "base_true_damage": 20,
+    "true_damage_growth": 3.5294117647058822,
+    "cooldown": 10
+  },
+  "Last Stand": {
+    "thresholds": [
+      {
+        "max_health_percent": 0.6,
+        "damage_amp_percent": 0.05
+      },
+      {
+        "max_health_percent": 0.5,
+        "damage_amp_percent": 0.07
+      },
+      {
+        "max_health_percent": 0.4,
+        "damage_amp_percent": 0.09
+      },
+      {
+        "max_health_percent": 0.3,
+        "damage_amp_percent": 0.11
+      }
+    ]
+  },
+  "Axiom Archanist": {
+    "single_target_damage_amp_percent": 0.12,
+    "aoe_damage_amp_percent": 0.08
+  },
+  "Cheap Shot": {
+    "base_true_damage": 10,
+    "true_damage_growth": 2.0588235294117645,
+    "cooldown": 4
+  },
+  "Scorch": {
+    "base_damage": 20,
+    "damage_growth": 1.1764705882352942,
+    "cooldown": 10,
+    "delay": 1.0
+  },
+  "Hail of Blades": {
+    "max_attacks": 3,
+    "cooldown": 10,
+    "bonus_as_percent_melee": 140,
+    "bonus_as_percent_ranged": 80
+  },
+  "First Strike": {
+    "duration": 3.1,
+    "bonus_true_percent": 0.07,
+    "cooldown": 30
+  },
+  "Conqueror": {
+    "stack_duration": 5,
+    "max_stacks": 12,
+    "stacks_per_auto_melee": 2,
+    "stacks_per_auto_ranged": 1,
+    "stacks_per_ability": 2,
+    "ap_per_stack": {
+      "min": 1.8,
+      "max": 4.0
+    },
+    "ad_per_stack": {
+      "min": 1.08,
+      "max": 2.4
+    }
+  },
+  "Triple Tonic": {
+    "bonus_ad": 12,
+    "bonus_ap": 20
+  },
+  "9 Adaptive Force": {
+    "ap": 9,
+    "ad": 5.4
+  }
+}

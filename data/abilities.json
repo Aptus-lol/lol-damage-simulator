@@ -1,0 +1,638 @@
+{
+  "diana": {
+    "P": {
+      "name": "Moonsilver Blade",
+      "damage_type": "Magic",
+      "cleave_ap_ratio": 0.5,
+      "buff_duration": 5,
+      "permanent_bonus_as_base": 0.15,
+      "permanent_bonus_as_by_level": 0.011764705882352941,
+      "cleave_base_damage_by_level": [
+        20,
+        25,
+        30,
+        35,
+        40,
+        45,
+        55,
+        65,
+        75,
+        85,
+        95,
+        110,
+        125,
+        140,
+        155,
+        170,
+        195,
+        220
+      ]
+    },
+    "Q": {
+      "name": "Crescent Strike",
+      "damage_type": "Magic",
+      "cast_time": 0.25,
+      "levels": {
+        "1": {
+          "cooldown": 8,
+          "base_damage": 70,
+          "ap_ratio": 0.7
+        },
+        "2": {
+          "cooldown": 8,
+          "base_damage": 105,
+          "ap_ratio": 0.7
+        },
+        "3": {
+          "cooldown": 8,
+          "base_damage": 140,
+          "ap_ratio": 0.7
+        },
+        "4": {
+          "cooldown": 8,
+          "base_damage": 175,
+          "ap_ratio": 0.7
+        },
+        "5": {
+          "cooldown": 8,
+          "base_damage": 210,
+          "ap_ratio": 0.7
+        }
+      }
+    },
+    "W": {
+      "name": "Pale Cascade",
+      "damage_type": "Magic",
+      "cast_time": 0.0,
+      "levels": {
+        "1": {
+          "cooldown": 15,
+          "base_damage_per_orb": 20,
+          "ap_ratio_per_orb": 0.18
+        },
+        "2": {
+          "cooldown": 13.5,
+          "base_damage_per_orb": 32,
+          "ap_ratio_per_orb": 0.18
+        },
+        "3": {
+          "cooldown": 12,
+          "base_damage_per_orb": 44,
+          "ap_ratio_per_orb": 0.18
+        },
+        "4": {
+          "cooldown": 10.5,
+          "base_damage_per_orb": 56,
+          "ap_ratio_per_orb": 0.18
+        },
+        "5": {
+          "cooldown": 9,
+          "base_damage_per_orb": 68,
+          "ap_ratio_per_orb": 0.18
+        }
+      }
+    },
+    "E": {
+      "name": "Lunar Rush",
+      "damage_type": "Magic",
+      "cast_time": 0.1,
+      "is_dash": true,
+      "levels": {
+        "1": {
+          "cooldown": 22,
+          "base_damage": 50,
+          "ap_ratio": 0.6
+        },
+        "2": {
+          "cooldown": 20,
+          "base_damage": 70,
+          "ap_ratio": 0.6
+        },
+        "3": {
+          "cooldown": 18,
+          "base_damage": 90,
+          "ap_ratio": 0.6
+        },
+        "4": {
+          "cooldown": 16,
+          "base_damage": 110,
+          "ap_ratio": 0.6
+        },
+        "5": {
+          "cooldown": 14,
+          "base_damage": 130,
+          "ap_ratio": 0.6
+        }
+      }
+    },
+    "R": {
+      "name": "Moonfall",
+      "damage_type": "Magic",
+      "cast_time": 0.25,
+      "levels": {
+        "1": {
+          "cooldown": 100,
+          "base_damage": 200,
+          "ap_ratio": 0.6
+        },
+        "2": {
+          "cooldown": 90,
+          "base_damage": 300,
+          "ap_ratio": 0.6
+        },
+        "3": {
+          "cooldown": 80,
+          "base_damage": 400,
+          "ap_ratio": 0.6
+        }
+      },
+      "is_aoe": true,
+      "crowd_control": {
+        "type": "immobilize",
+        "duration": 1.0,
+        "label": "Diana Moonfall CC"
+      }
+    }
+  },
+  "fiddlesticks": {
+    "P": {
+      "name": "A Harmless Scarecrow"
+    },
+    "Q": {
+      "name": "Terrify",
+      "damage_type": "Magic",
+      "cast_time": 0.35,
+      "levels": {
+        "1": {
+          "cooldown": 15,
+          "current_hp_percent": 0.04,
+          "ap_ratio_per_100_ap": 0.03
+        },
+        "2": {
+          "cooldown": 14,
+          "current_hp_percent": 0.045,
+          "ap_ratio_per_100_ap": 0.03
+        },
+        "3": {
+          "cooldown": 13,
+          "current_hp_percent": 0.05,
+          "ap_ratio_per_100_ap": 0.03
+        },
+        "4": {
+          "cooldown": 12,
+          "current_hp_percent": 0.055,
+          "ap_ratio_per_100_ap": 0.03
+        },
+        "5": {
+          "cooldown": 11,
+          "current_hp_percent": 0.06,
+          "ap_ratio_per_100_ap": 0.03
+        }
+      },
+      "crowd_control": {
+        "type": "fear",
+        "duration": 1.5,
+        "label": "Fiddlesticks Fear"
+      }
+    },
+    "W": {
+      "name": "Bountiful Harvest",
+      "damage_type": "Magic",
+      "cast_time": 0.25,
+      "channel_duration": 1.75,
+      "total_damage_ticks": 8,
+      "tick_interval": 0.25,
+      "levels": {
+        "1": {
+          "cooldown": 9,
+          "base_damage_per_tick": 15,
+          "ap_ratio_per_tick": 0.1125,
+          "missing_hp_damage_percent": 0.12
+        },
+        "2": {
+          "cooldown": 8.5,
+          "base_damage_per_tick": 22.5,
+          "ap_ratio_per_tick": 0.1125,
+          "missing_hp_damage_percent": 0.145
+        },
+        "3": {
+          "cooldown": 8,
+          "base_damage_per_tick": 30,
+          "ap_ratio_per_tick": 0.1125,
+          "missing_hp_damage_percent": 0.17
+        },
+        "4": {
+          "cooldown": 7.5,
+          "base_damage_per_tick": 37.5,
+          "ap_ratio_per_tick": 0.1125,
+          "missing_hp_damage_percent": 0.195
+        },
+        "5": {
+          "cooldown": 7,
+          "base_damage_per_tick": 45,
+          "ap_ratio_per_tick": 0.1125,
+          "missing_hp_damage_percent": 0.22
+        }
+      }
+    },
+    "E": {
+      "name": "Reap",
+      "damage_type": "Magic",
+      "cast_time": 0.4,
+      "levels": {
+        "1": {
+          "cooldown": 10,
+          "base_damage": 70,
+          "ap_ratio": 0.5
+        },
+        "2": {
+          "cooldown": 9,
+          "base_damage": 105,
+          "ap_ratio": 0.5
+        },
+        "3": {
+          "cooldown": 8,
+          "base_damage": 140,
+          "ap_ratio": 0.5
+        },
+        "4": {
+          "cooldown": 7,
+          "base_damage": 175,
+          "ap_ratio": 0.5
+        },
+        "5": {
+          "cooldown": 6,
+          "base_damage": 210,
+          "ap_ratio": 0.5
+        }
+      }
+    },
+    "R": {
+      "name": "Crowstorm",
+      "damage_type": "Magic",
+      "cast_time": 1.5,
+      "channel_duration": 4.75,
+      "total_ticks": 20,
+      "tick_interval": 0.25,
+      "is_dash": true,
+      "levels": {
+        "1": {
+          "cooldown": 140,
+          "base_damage_per_tick": 37.5,
+          "ap_ratio_per_tick": 0.125
+        },
+        "2": {
+          "cooldown": 110,
+          "base_damage_per_tick": 62.5,
+          "ap_ratio_per_tick": 0.125
+        },
+        "3": {
+          "cooldown": 80,
+          "base_damage_per_tick": 87.5,
+          "ap_ratio_per_tick": 0.125
+        }
+      },
+      "is_aoe": true
+    }
+  },
+  "ekko": {
+    "P": {
+      "name": "Z-Drive Resonance",
+      "damage_type": "Magic",
+      "ap_ratio": 0.9,
+      "base_damage_by_level": [
+        30,
+        40,
+        50,
+        60,
+        70,
+        80,
+        85,
+        90,
+        95,
+        100,
+        105,
+        110,
+        115,
+        120,
+        125,
+        130,
+        135,
+        140
+      ]
+    },
+    "Q": {
+      "name": "Timewinder",
+      "damage_type": "Magic",
+      "cast_time": 0.25,
+      "return_delay": 2.0,
+      "levels": {
+        "1": {
+          "cooldown": 9,
+          "outgoing_damage": 80,
+          "outgoing_ap_ratio": 0.3,
+          "return_damage": 40,
+          "return_ap_ratio": 0.6
+        },
+        "2": {
+          "cooldown": 8.5,
+          "outgoing_damage": 95,
+          "outgoing_ap_ratio": 0.3,
+          "return_damage": 65,
+          "return_ap_ratio": 0.6
+        },
+        "3": {
+          "cooldown": 8,
+          "outgoing_damage": 110,
+          "outgoing_ap_ratio": 0.3,
+          "return_damage": 90,
+          "return_ap_ratio": 0.6
+        },
+        "4": {
+          "cooldown": 7.5,
+          "outgoing_damage": 125,
+          "outgoing_ap_ratio": 0.3,
+          "return_damage": 115,
+          "return_ap_ratio": 0.6
+        },
+        "5": {
+          "cooldown": 7,
+          "outgoing_damage": 140,
+          "outgoing_ap_ratio": 0.3,
+          "return_damage": 140,
+          "return_ap_ratio": 0.6
+        }
+      }
+    },
+    "W": {
+      "name": "Parallel Convergence",
+      "damage_type": "Magic",
+      "levels": {
+        "1": {
+          "cooldown": 22,
+          "passive_missing_hp_percent": 0.03,
+          "ap_ratio_per_ap": 0.0003
+        },
+        "2": {
+          "cooldown": 21,
+          "passive_missing_hp_percent": 0.03,
+          "ap_ratio_per_ap": 0.0003
+        },
+        "3": {
+          "cooldown": 20,
+          "passive_missing_hp_percent": 0.03,
+          "ap_ratio_per_ap": 0.0003
+        },
+        "4": {
+          "cooldown": 19,
+          "passive_missing_hp_percent": 0.03,
+          "ap_ratio_per_ap": 0.0003
+        },
+        "5": {
+          "cooldown": 18,
+          "passive_missing_hp_percent": 0.03,
+          "ap_ratio_per_ap": 0.0003
+        }
+      },
+      "passive": {
+        "threshold_percent": 0.3
+      }
+    },
+    "E": {
+      "name": "Phase Dive",
+      "damage_type": "Magic",
+      "cast_time": 0.3,
+      "is_dash": true,
+      "empowered_window": 3.0,
+      "levels": {
+        "1": {
+          "cooldown": 9,
+          "base_empowered_damage": 50,
+          "ap_ratio": 0.4
+        },
+        "2": {
+          "cooldown": 8.5,
+          "base_empowered_damage": 75,
+          "ap_ratio": 0.4
+        },
+        "3": {
+          "cooldown": 8,
+          "base_empowered_damage": 100,
+          "ap_ratio": 0.4
+        },
+        "4": {
+          "cooldown": 7.5,
+          "base_empowered_damage": 125,
+          "ap_ratio": 0.4
+        },
+        "5": {
+          "cooldown": 7,
+          "base_empowered_damage": 150,
+          "ap_ratio": 0.4
+        }
+      }
+    },
+    "R": {
+      "name": "Chronobreak",
+      "damage_type": "Magic",
+      "cast_time": 0.5,
+      "is_dash": true,
+      "is_aoe": true,
+      "levels": {
+        "1": {
+          "cooldown": 110,
+          "base_damage": 200,
+          "ap_ratio": 1.75
+        },
+        "2": {
+          "cooldown": 80,
+          "base_damage": 350,
+          "ap_ratio": 1.75
+        },
+        "3": {
+          "cooldown": 50,
+          "base_damage": 500,
+          "ap_ratio": 1.75
+        }
+      }
+    }
+  },
+  "evelynn": {
+    "P": {
+      "name": "Demon Shade",
+      "damage_type": "Magic"
+    },
+    "Q": {
+      "name": "Hate Spike",
+      "damage_type": "Magic",
+      "cast_time": 0.25,
+      "spike_interval": 0.4,
+      "bonus_instance_count": 3,
+      "bonus_instance_window": 4.0,
+      "levels": {
+        "1": {
+          "cooldown": 4,
+          "initial_damage": 25,
+          "initial_ap_ratio": 0.25,
+          "spike_damage": 25,
+          "spike_ap_ratio": 0.25,
+          "bonus_onhit_damage": 15,
+          "bonus_onhit_ap_ratio": 0.25
+        },
+        "2": {
+          "cooldown": 4,
+          "initial_damage": 30,
+          "initial_ap_ratio": 0.25,
+          "spike_damage": 30,
+          "spike_ap_ratio": 0.25,
+          "bonus_onhit_damage": 25,
+          "bonus_onhit_ap_ratio": 0.25
+        },
+        "3": {
+          "cooldown": 4,
+          "initial_damage": 35,
+          "initial_ap_ratio": 0.25,
+          "spike_damage": 35,
+          "spike_ap_ratio": 0.25,
+          "bonus_onhit_damage": 35,
+          "bonus_onhit_ap_ratio": 0.25
+        },
+        "4": {
+          "cooldown": 4,
+          "initial_damage": 40,
+          "initial_ap_ratio": 0.25,
+          "spike_damage": 40,
+          "spike_ap_ratio": 0.25,
+          "bonus_onhit_damage": 45,
+          "bonus_onhit_ap_ratio": 0.25
+        },
+        "5": {
+          "cooldown": 4,
+          "initial_damage": 45,
+          "initial_ap_ratio": 0.25,
+          "spike_damage": 45,
+          "spike_ap_ratio": 0.25,
+          "bonus_onhit_damage": 55,
+          "bonus_onhit_ap_ratio": 0.25
+        }
+      }
+    },
+    "W": {
+      "name": "Allure",
+      "damage_type": "Magic",
+      "cast_time": 0.25,
+      "delayed_charm_time": 2.5,
+      "levels": {
+        "1": {
+          "cooldown": 15,
+          "mr_shred": 0.35,
+          "mr_shred_duration": 4.0
+        },
+        "2": {
+          "cooldown": 14,
+          "mr_shred": 0.375,
+          "mr_shred_duration": 4.0
+        },
+        "3": {
+          "cooldown": 13,
+          "mr_shred": 0.4,
+          "mr_shred_duration": 4.0
+        },
+        "4": {
+          "cooldown": 12,
+          "mr_shred": 0.425,
+          "mr_shred_duration": 4.0
+        },
+        "5": {
+          "cooldown": 11,
+          "mr_shred": 0.45,
+          "mr_shred_duration": 4.0
+        }
+      }
+    },
+    "E": {
+      "name": "Whiplash",
+      "damage_type": "Magic",
+      "cast_time": 0.25,
+      "levels": {
+        "1": {
+          "cooldown": 8,
+          "base_damage": 60,
+          "base_percent_max_hp": 0.03,
+          "base_percent_ap_ratio": 0.00015,
+          "bonus_damage": 80,
+          "bonus_percent_max_hp": 0.04,
+          "bonus_percent_ap_ratio": 0.00025
+        },
+        "2": {
+          "cooldown": 8,
+          "base_damage": 90,
+          "base_percent_max_hp": 0.03,
+          "base_percent_ap_ratio": 0.00015,
+          "bonus_damage": 120,
+          "bonus_percent_max_hp": 0.04,
+          "bonus_percent_ap_ratio": 0.00025
+        },
+        "3": {
+          "cooldown": 8,
+          "base_damage": 120,
+          "base_percent_max_hp": 0.03,
+          "base_percent_ap_ratio": 0.00015,
+          "bonus_damage": 160,
+          "bonus_percent_max_hp": 0.04,
+          "bonus_percent_ap_ratio": 0.00025
+        },
+        "4": {
+          "cooldown": 8,
+          "base_damage": 150,
+          "base_percent_max_hp": 0.03,
+          "base_percent_ap_ratio": 0.00015,
+          "bonus_damage": 200,
+          "bonus_percent_max_hp": 0.04,
+          "bonus_percent_ap_ratio": 0.00025
+        },
+        "5": {
+          "cooldown": 8,
+          "base_damage": 180,
+          "base_percent_max_hp": 0.03,
+          "base_percent_ap_ratio": 0.00015,
+          "bonus_damage": 240,
+          "bonus_percent_max_hp": 0.04,
+          "bonus_percent_ap_ratio": 0.00025
+        }
+      }
+    },
+    "R": {
+      "name": "Last Caress",
+      "damage_type": "Magic",
+      "cast_time": 0.35,
+      "is_dash": true,
+      "levels": {
+        "1": {
+          "cooldown": 140,
+          "base_damage": 125,
+          "ap_ratio": 0.75,
+          "empowered_damage": 300,
+          "empowered_ap_ratio": 1.8,
+          "execute_threshold_percent": 0.3
+        },
+        "2": {
+          "cooldown": 110,
+          "base_damage": 250,
+          "ap_ratio": 0.75,
+          "empowered_damage": 600,
+          "empowered_ap_ratio": 1.8,
+          "execute_threshold_percent": 0.3
+        },
+        "3": {
+          "cooldown": 80,
+          "base_damage": 375,
+          "ap_ratio": 0.75,
+          "empowered_damage": 900,
+          "empowered_ap_ratio": 1.8,
+          "execute_threshold_percent": 0.3
+        }
+      }
+    }
+  }
+}

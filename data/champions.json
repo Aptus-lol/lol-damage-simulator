@@ -1,0 +1,130 @@
+{
+  "diana": {
+    "name": "Diana",
+    "range": "Melee",
+    "damage_type": "Magic",
+    "stats": {
+      "health": {
+        "base": 640,
+        "growth": 109
+      },
+      "armor": {
+        "base": 31,
+        "growth": 4.3
+      },
+      "magic_resist": {
+        "base": 32,
+        "growth": 2.05
+      },
+      "attack_damage": {
+        "base": 57,
+        "growth": 3
+      },
+      "attack_speed": {
+        "base": 0.625,
+        "ratio": 0.694,
+        "bonus_as_from_levels": 0.02,
+        "windup_percent": 0.20833
+      },
+      "attack_range": {
+        "base": 150
+      }
+    }
+  },
+  "fiddlesticks": {
+    "name": "Fiddlesticks",
+    "range": "Ranged",
+    "damage_type": "Magic",
+    "stats": {
+      "health": {
+        "base": 650,
+        "growth": 106
+      },
+      "armor": {
+        "base": 34,
+        "growth": 4.7
+      },
+      "magic_resist": {
+        "base": 30,
+        "growth": 1.3
+      },
+      "attack_damage": {
+        "base": 55,
+        "growth": 3
+      },
+      "attack_speed": {
+        "base": 0.625,
+        "ratio": 0.625,
+        "bonus_as_from_levels": 0.0211,
+        "windup_percent": 0.30
+      },
+      "attack_range": {
+        "base": 480
+      }
+    }
+  },
+  "ekko": {
+    "name": "Ekko",
+    "range": "Melee",
+    "damage_type": "Magic",
+    "stats": {
+      "health": {
+        "base": 655,
+        "growth": 99
+      },
+      "armor": {
+        "base": 32,
+        "growth": 4.2
+      },
+      "magic_resist": {
+        "base": 32,
+        "growth": 2.05
+      },
+      "attack_damage": {
+        "base": 58,
+        "growth": 3
+      },
+      "attack_speed": {
+        "base": 0.688,
+        "ratio": 0.625,
+        "bonus_as_from_levels": 0.033,
+        "windup_percent": 0.1625
+      },
+      "attack_range": {
+        "base": 125
+      }
+    }
+  },
+  "evelynn": {
+    "name": "Evelynn",
+    "range": "Melee",
+    "damage_type": "Magic",
+    "stats": {
+      "health": {
+        "base": 642,
+        "growth": 98
+      },
+      "armor": {
+        "base": 37,
+        "growth": 4.7
+      },
+      "magic_resist": {
+        "base": 32,
+        "growth": 2.05
+      },
+      "attack_damage": {
+        "base": 61,
+        "growth": 3
+      },
+      "attack_speed": {
+        "base": 0.667,
+        "ratio": 0.667,
+        "bonus_as_from_levels": 0.0211,
+        "windup_percent": 0.1533
+      },
+      "attack_range": {
+        "base": 125
+      }
+    }
+  }
+}
